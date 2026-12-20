@@ -4,7 +4,7 @@ const express = require('express');
 const app = express();
 app.use(express.json({ limit: '1mb' }));
 
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 const MODEL = 'openai/gpt-oss-20b';
 
 app.get('/', (req, res) => {
